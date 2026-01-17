@@ -1,0 +1,20 @@
+$TTL   60000
+@               IN      SOA     nssyl.syl.    root.nssyl.syl. (
+                        2024010401 ; serial
+                        28800 ; refresh
+                        14400 ; retry
+                        3600000 ; expire
+                        0 ; negative cache ttl
+                        )
+
+@                   IN      NS      nssyl.syl.
+nssyl               IN      A       192.168.0.1
+ns                  IN      CNAME   nssyl
+
+royal               IN      NS      nsroyal.royal.syl.
+nsroyal.royal       IN      A       192.168.0.11
+royal               IN      DS      272 8 2 355A5570A2DEA5E4FDC08FABDDD982896FB62C0C05E5A5B9BE0DA5A3143BBABA
+
+$INCLUDE "/etc/bind/keys/Ksyl.+008+20901.key" ;
+$INCLUDE "/etc/bind/keys/Ksyl.+008+39782.key" ;
+

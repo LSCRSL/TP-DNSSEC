@@ -1,0 +1,20 @@
+$TTL    60000
+@               IN      SOA     nsnet.net.    root.nsnet.net. (
+                        2006031202 ; serial
+                        28800 ; refresh
+                        14400 ; retry
+                        3600000 ; expire
+                        0 ; negative cache ttl
+                        )
+@               IN      NS      nsnet.net.
+nsnet           IN      A       192.168.0.2
+ns              IN      CNAME   nsnet
+
+ssrc 		IN 	NS 	nsssrc.ssrc.net.
+nsssrc.ssrc	IN 	A	192.168.0.22
+ssrc            IN      DS      44477 8 2 8804E53175DEE427E4B38815E674A25A85A74CFE836426D579852D4DBA456958
+
+$INCLUDE "/etc/bind/keys/Knet.+008+05347.key" ;
+$INCLUDE "/etc/bind/keys/Knet.+008+05815.key" ;
+
+

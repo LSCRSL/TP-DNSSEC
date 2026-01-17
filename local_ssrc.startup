@@ -1,0 +1,6 @@
+/sbin/ifconfig eth0 192.168.0.220 up
+mkdir /var/log/bind
+chown -R bind:bind /var/log/bind
+chown -R bind:bind /etc/bind
+chmod 755 /etc/init.d/named
+/etc/init.d/named start
